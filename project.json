@@ -1,0 +1,42 @@
+{
+  "title": "prelit_01A_alf",
+  "date": "4/02/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "prelit_02b_alf.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 15,
+  "mediaFiles": 18,
+  "totalSize": 498833,
+  "files": [
+    "12.png",
+    "cigarra-resized.jpg",
+    "cigarra.mp3",
+    "cucaracha-resized.jpg",
+    "cucaracha.mp3",
+    "escarabajo-resized.jpg",
+    "escarabajo.mp3",
+    "favicon.ico",
+    "gusano-resized.jpg",
+    "gusano.mp3",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "mosca-resized.jpg",
+    "mosca.mp3",
+    "polilla-resized.jpg",
+    "polilla.mp3",
+    "prelit_02b_alf.jclic",
+    "prelit_02b_alf.jclic.js",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json"
+  ]
+}
